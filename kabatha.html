@@ -1,0 +1,281 @@
+<!DOCTYPE>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samuel's Résumé </title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root {
+  --bg: #050505;
+  --card: rgba(255,255,255,0.06);
+  --border: rgba(255,255,255,0.08);
+  --text: #ffffff;
+  --muted: #a1a1aa;
+  --accent: #6366f1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #111 0%, #000 60%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,255,255,0.15);
+}
+
+/* Avatar */
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar img {
+  width: 110px;
+  height: 110px;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #222;
+}
+
+.avatar h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.avatar p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: rgba(255,255,255,0.08);
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* Titles */
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+}
+
+ul li {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background: rgba(255,255,255,0.08);
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+/* Footer links */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.links a {
+  text-decoration: none;
+  color: var(--text);
+  background: rgba(255,255,255,0.08);
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  background: var(--accent);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="grid">
+
+    <!-- Profile -->
+    <div class="card avatar">
+    <img src="https://images.unsplash.com/photo-1541542684-4c7a7a4cf2f7">
+      <div class="avatar h2">
+        <h2>Samuel Kabatha</h2>
+      <div class="avatar p">
+        <p>// Collaborating on Software Development</p>
+        <p>// Web &amp; Mobile Solutions</p>
+        <p> and IT Consultancy.</p>
+        <p>// Passionate about scalable digital products.</p>
+        <p>// AI-driven innovation, and global partnership.</p>
+        <p>// Available for worldwide projects.</p>
+        <div class="tags">
+          <span class="tag">🎮 Gaming</span>
+          <span class="tag">🎬 Film Making</span>
+          <span class="tag">✈️ Traveling</span>
+        </div>
+      </div>
+     </div>
+    </div>
+   </div>
+
+    <!-- Freelancer -->
+    <div class="card">
+      <div class="title">Freelancer <span style="float:right;color:var(--muted)">2025 – Now</span></div>
+      <ul>
+        <li>Worked on diverse Systems &amp; brand identity projects</li>
+        <li>Collaborated with international clients</li>
+        <li>Developed a versatile design skill set</li>
+        <li>Adapted to unique brand challenges</li>
+      </ul>
+    </div>
+
+    <!-- Meetzed -->
+    <div class="card">
+      <div class="title">Nanyuki Teaching and Referral Hospital <span style="float:right;color:var(--muted)">2024 – 2025</span></div>
+      <ul>
+        <li>Supported Lead Designer on projects.</li>
+        <li>Repairing,replacing and maintain of IT devices including servers.</li>
+        <li>Immediate response to calls concerning various systems.</li>
+        <li>Installation and upgrading of new utility software.</li>
+        <li>Tools: Funsoft,Labware and Nascop EMR</li>
+      </ul>
+    </div>
+
+    <!-- Design Tools -->
+    <div class="card">
+      <div class="title">Design Tools</div>
+      <div class="skills">
+        <span class="skill">Ai</span>
+        <span class="skill">Ps</span>
+        <span class="skill">Id</span>
+        <span class="skill">Xd</span>
+      </div>
+    </div>
+
+    <!-- Editing Tools -->
+    <div class="card">
+      <div class="title">Tech Stack</div>
+      <div class="skills">
+        <span class="skill"><strong>Platforms</strong> Windows</span>
+        <span class="skill"><strong>Languages</strong> C#,C++,python,Java,javaScript</span>
+        <span class="skill"><strong>Tools</strong> PHP,HTML,CSS3</span>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="card">
+      <div class="title">Education</div>
+      <ul>
+        <li><strong>High School</strong> — Humanities (2019)</li>
+        <li><strong>Certificate</strong> — Animation &amp; Graphic Design</li>
+        <li><strong>Graduation</strong> — Bachelor's Degree in Computer Science</li>
+      </ul>
+    </div>
+
+    <!-- Languages -->
+    <div class="card">
+      <div class="title">Languages</div>
+      <div class="skills">
+        <span class="skill">🇮🇳 French  B1-professional</span>
+        <span class="skill">🇬🇧 English C1-fluent</span>
+        <span class="skill">🇺🇸 English C1-fluent</span><br>
+        <span class="skill">  Swahili  C2-expert</span>
+      </div>
+    </div>
+
+    <!-- Portfolio -->
+    <div class="card">
+      <div class="title">Portfolio</div>
+      <div class="links">
+        <a href="#">Bento</a>
+        <a href="#">Behance</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">Dribbble</a>
+      </div>
+    </div>
+
+    <!-- Details -->
+    <div class="card">
+      <div class="title">Personal Information</div>
+      <ul>
+        <li><strong>Role</strong> Founder &amp; CEO|Software Engineer|Entrepreneur</li>
+        <li><strong>Email</strong> samterrencekabatha.github.io</li>
+        <li><strong>Vehicle Licence</strong> true</li> 
+        <li>🎂        26 Years</li>
+        <li>🌐        iamsamfreelancer.github.io</li>
+        <li>📞        +254 796071670</li>
+        <li>📍         Kenya</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+
+</body></html>
